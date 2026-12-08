@@ -1,4 +1,4 @@
-#include <cstdint>
+#include <stdint.h>
 #include "DLS27Offsets.h"
 
 namespace {
