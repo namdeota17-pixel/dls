@@ -1,5 +1,5 @@
 #pragma once
-#include <stdint.h>
+#include <cstdint>
 
 namespace DLS27 {
     constexpr uint64_t UNSET_RVA = 0xFFFFFFFFFFFFFFFFULL;
