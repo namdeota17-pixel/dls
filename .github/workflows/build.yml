@@ -20,13 +20,15 @@ jobs:
         run: |
           mkdir -p build
           CLANG_RES_DIR=$(clang -print-resource-dir)
-          clang++ \
+          clang \
+            -x c++ \
             -target arm64-apple-ios14.0 \
             -std=c++20 \
             -nostdlibinc \
             -isystem "$CLANG_RES_DIR/include" \
             -O2 \
             -fPIC \
+            -nostdlib \
             -shared \
             -fuse-ld=lld \
             -Wl,-arch,arm64 \
